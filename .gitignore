@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+.env/
+
+# Node
+node_modules/
+.next/
+.nuxt/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project output
+poisson-output/
+*.png
+*.gif
+
+# Simulation
+simulation_data.json
+
+# Credentials
+.env
+*.key
+*.pem
